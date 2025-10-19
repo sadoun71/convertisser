@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2025/10/19 09:14:55.416,=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Project7PCH1.h</Transaction>
+    <Transaction>2025/10/19 09:14:56.635,=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Unit3.cpp</Transaction>
+    <Transaction>2025/10/19 09:17:43.629,C:\Users\SADOUN\Desktop\convertisseur\ConvertisseurPCH1.h=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Project7PCH1.h</Transaction>
+    <Transaction>2025/10/19 09:17:43.675,C:\Users\SADOUN\Desktop\convertisseur\Unit3.dfm=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Unit3.dfm</Transaction>
+    <Transaction>2025/10/19 09:17:43.675,C:\Users\SADOUN\Desktop\convertisseur\Unit3.h=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Unit3.h</Transaction>
+    <Transaction>2025/10/19 09:17:43.675,C:\Users\SADOUN\Desktop\convertisseur\Unit3.cpp=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Unit3.cpp</Transaction>
+    <Transaction>2025/10/19 09:17:43.707,C:\Users\SADOUN\Desktop\convertisseur\Convertisseur.cbproj=C:\Users\SADOUN\Documents\Embarcadero\Studio\Projets\Project7.cbproj</Transaction>
+    <Transaction>2025/10/19 09:18:39.972,C:\Users\SADOUN\Desktop\convertisseur\UConvertisseur.cpp=C:\Users\SADOUN\Desktop\convertisseur\Unit3.cpp</Transaction>
+    <Transaction>2025/10/19 09:18:39.972,C:\Users\SADOUN\Desktop\convertisseur\UConvertisseur.dfm=C:\Users\SADOUN\Desktop\convertisseur\Unit3.dfm</Transaction>
+    <Transaction>2025/10/19 09:18:39.972,C:\Users\SADOUN\Desktop\convertisseur\UConvertisseur.h=C:\Users\SADOUN\Desktop\convertisseur\Unit3.h</Transaction>
+  </Transactions>
+</BorlandProject>
